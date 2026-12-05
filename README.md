@@ -44,6 +44,12 @@ text properties (align, transform, letter-spacing, line-height, white-space).
 JavaScript: functions, `if` statements, loops, `getElementById`, `addEventListener`
 and changing the page with `textContent` and `style`.
 
+## Presentation
+
+The project presentation is in this repository: `Cyber-Toolkit-Presentation.pptx`.
+
+![QR code for the live site](qr.png)
+
 ## Run it
 
 Open `index.html` in any browser. No installation and no internet connection needed.
