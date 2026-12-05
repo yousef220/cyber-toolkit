@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber Toolkit | Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="wrap">
+
+        <header class="site-header">
+            <a class="brand" href="index.html">
+                <img src="logo.png" alt="Cyber Toolkit logo" width="46" height="46">
+                <span class="brand-name">Cyber Toolkit</span>
+            </a>
+
+            <nav class="menu">
+                <a class="menu-link menu-link-active" href="index.html">Home</a>
+                <a class="menu-link" href="tools.html">Tools</a>
+                <a class="menu-link" href="#about">About</a>
+            </nav>
+        </header>
+
+        <section class="hero">
+            <p class="tag">Web Programming Project &middot; CSE211</p>
+            <h1 class="hero-title">Passwords are the <mark>first wall</mark>.</h1>
+            <p class="hero-text">
+                Cyber Toolkit is a small website that helps you build a strong password,
+                test the one you already use, and hide a message with a classic cipher.
+                Everything is made with the HTML and CSS from our lectures, plus a little
+                JavaScript to make the tools answer when you click.
+            </p>
+            <a class="btn" href="tools.html">Open the tools</a>
+            <a class="btn btn-ghost" href="#about">What is inside</a>
+        </section>
+
+        <section class="section">
+            <h2 class="section-title">Three tools, one page</h2>
+
+            <div class="cards">
+                <div class="card">
+                    <h3 class="card-title">Password Generator</h3>
+                    <p class="card-text">
+                        Pick a length and the characters you allow, and the page builds a
+                        random password for you.
+                    </p>
+                    <p class="card-tag">HTML form &middot; JavaScript</p>
+                </div>
+
+                <div class="card">
+                    <h3 class="card-title">Strength Checker</h3>
+                    <p class="card-text">
+                        Type a password and see its score, with a short note on what is
+                        missing: length, numbers, symbols.
+                    </p>
+                    <p class="card-tag">JavaScript &middot; CSS colors</p>
+                </div>
+
+                <div class="card">
+                    <h3 class="card-title">Caesar Cipher</h3>
+                    <p class="card-text">
+                        Shift the letters of any text by a number you choose, then shift
+                        them back to read it again.
+                    </p>
+                    <p class="card-tag">JavaScript &middot; strings</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="about">
+            <h2 class="section-title">What the project uses</h2>
+
+            <table class="info-table">
+                <tr>
+                    <th>Part</th>
+                    <th>Tool</th>
+                    <th>Where it is used</th>
+                </tr>
+                <tr>
+                    <td>HTML</td>
+                    <td>Headings, paragraphs, lists, tables, links, images</td>
+                    <td>This page and the tools page</td>
+                </tr>
+                <tr>
+                    <td>HTML</td>
+                    <td>Forms: text, email, number, range, checkbox, textarea</td>
+                    <td>Every tool on the tools page</td>
+                </tr>
+                <tr>
+                    <td>CSS</td>
+                    <td>Selectors, colors, background, border, padding and margin</td>
+                    <td>The whole look of the site</td>
+                </tr>
+                <tr>
+                    <td>CSS</td>
+                    <td>Display, width and height, outline, text properties</td>
+                    <td>Cards, buttons and titles</td>
+                </tr>
+                <tr>
+                    <td>JavaScript</td>
+                    <td>Functions, if statements, loops, DOM and events</td>
+                    <td>The three tools and the contact form</td>
+                </tr>
+            </table>
+
+            <h3 class="sub-title">Why this idea</h3>
+            <ul class="feature-list">
+                <li>It solves a real problem: weak passwords are the easiest way into an account.</li>
+                <li>Every tool runs inside the browser, so nothing you type is sent anywhere.</li>
+                <li>It shows the course material in use: a form, a table, lists, and styled boxes.</li>
+                <li>It works offline: open the file and the tools still work.</li>
+            </ul>
+
+            <h3 class="sub-title">How to read the code</h3>
+            <ol class="feature-list">
+                <li><strong>index.html</strong> holds this page: header, hero, cards and the table.</li>
+                <li><strong>tools.html</strong> holds the four working blocks.</li>
+                <li><strong>style.css</strong> holds every color, border and space you see.</li>
+                <li><strong>script.js</strong> holds the functions that make the buttons work.</li>
+            </ol>
+        </section>
+
+        <hr class="line">
+
+        <footer class="site-footer">
+            <p class="footer-text">
+                Web Programming project &middot; Faculty of Computer Science and Engineering
+            </p>
+            <p class="footer-text">
+                Yousef Mohamed Elsayed &middot; Shahd Elshahat Gamal
+            </p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
