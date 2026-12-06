@@ -101,6 +101,31 @@
             <p class="output" id="cipherResult">The result will appear here.</p>
         </section>
 
+        <!-- Tool 4: contact form -->
+        <section class="panel" id="contact">
+            <h2 class="panel-title">4. Contact form</h2>
+            <p class="panel-text">
+                A form with a check before sending: the name, the email and the message
+                must be filled, and the email must look like an email.
+            </p>
+
+            <form id="contactForm">
+                <label for="visitorName" class="label">Your name</label><br>
+                <input type="text" id="visitorName" name="visitorName" placeholder="Full name" class="input"><br>
+
+                <label for="visitorEmail" class="label">Your email</label><br>
+                <input type="email" id="visitorEmail" name="visitorEmail" placeholder="name@example.com" class="input"><br>
+
+                <label for="visitorMessage" class="label">Message</label><br>
+                <textarea id="visitorMessage" name="visitorMessage" rows="4" cols="50" placeholder="What do you think of the toolkit?" class="input"></textarea><br>
+
+                <button type="submit" class="btn">Send</button>
+                <button type="reset" class="btn btn-ghost">Clear</button>
+            </form>
+
+            <p class="output" id="contactResult">Your message will be checked here.</p>
+        </section>
+
         <hr class="line">
 
         <footer class="site-footer">
