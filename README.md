@@ -1,7 +1,6 @@
 # Cyber Toolkit
 
-A two-page web project for the **Web Programming** course (CSE211), Faculty of Computer
-Science and Engineering.
+A two-page website with four small security tools that run entirely in the browser.
 
 **Live site:** https://yousef220.github.io/cyber-toolkit/
 
@@ -28,7 +27,7 @@ script.js     the functions behind the buttons
 logo.png      the site logo
 ```
 
-## Built with the course material
+## What it is built with
 
 HTML: document structure, headings, paragraphs, lists (`ul`, `ol`, `dl`), table,
 links, image, `mark`, `strong`, `address`, and a form with `label`, `fieldset`,
@@ -46,7 +45,7 @@ and changing the page with `textContent` and `style`.
 
 ## Presentation
 
-The project presentation is in this repository: `Cyber-Toolkit-Presentation.pptx`.
+A short presentation about the site is in this repository: `Cyber-Toolkit-Presentation.pptx`.
 
 ![QR code for the live site](qr.png)
 
