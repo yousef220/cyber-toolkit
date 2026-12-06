@@ -5,8 +5,7 @@
    2. Password generator
    3. Strength checker
    4. Caesar cipher
-   5. Contact form
-   6. Start the page
+   5. Start the page
    ============================================================= */
 
 /* ---------- 1. Small helpers ---------- */
@@ -228,50 +227,7 @@ function runCipher(direction) {
     }
 }
 
-/* ---------- 5. Contact form ---------- */
-
-function looksLikeEmail(text) {
-    var at = text.indexOf("@");
-    var dot = text.lastIndexOf(".");
-
-    if (at < 1) {
-        return false;
-    }
-    if (dot < at + 2) {
-        return false;
-    }
-    if (dot === text.length - 1) {
-        return false;
-    }
-
-    return true;
-}
-
-function checkContactForm(event) {
-    event.preventDefault();
-
-    var name = byId("visitorName").value;
-    var email = byId("visitorEmail").value;
-    var message = byId("visitorMessage").value;
-    var answer = byId("contactResult");
-
-    if (name.length < 2) {
-        answer.textContent = "Please write your name.";
-        return;
-    }
-    if (looksLikeEmail(email) === false) {
-        answer.textContent = "That email does not look right. Example: name@example.com";
-        return;
-    }
-    if (message.length < 5) {
-        answer.textContent = "Please write a longer message.";
-        return;
-    }
-
-    answer.textContent = "Thank you, " + name + ". Your message is ready to send.";
-}
-
-/* ---------- 6. Start the page ---------- */
+/* ---------- 5. Start the page ---------- */
 
 function startPage() {
     if (byId("generatorForm") !== null) {
@@ -293,10 +249,6 @@ function startPage() {
         byId("decodeBtn").addEventListener("click", function () {
             runCipher("decode");
         });
-    }
-
-    if (byId("contactForm") !== null) {
-        byId("contactForm").addEventListener("submit", checkContactForm);
     }
 }
 
