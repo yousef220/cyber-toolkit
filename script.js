@@ -1,6 +1,5 @@
 /* =============================================================
    Cyber Toolkit - script.js
-   CSE211 Web Programming project
    1. Small helpers
    2. Password generator
    3. Strength checker
