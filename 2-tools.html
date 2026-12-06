@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber Toolkit | Tools</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="wrap">
+
+        <header class="site-header">
+            <a class="brand" href="index.html">
+                <img src="logo.png" alt="Cyber Toolkit logo" width="46" height="46">
+                <span class="brand-name">Cyber Toolkit</span>
+            </a>
+
+            <nav class="menu">
+                <a class="menu-link" href="index.html">Home</a>
+                <a class="menu-link menu-link-active" href="tools.html">Tools</a>
+                <a class="menu-link" href="project.html">Project</a>
+                <a class="menu-link" href="index.html#about">About</a>
+            </nav>
+        </header>
+
+        <section class="page-head">
+            <h1 class="hero-title">The tools</h1>
+            <p class="hero-text">
+                Everything runs inside your browser. Nothing you type here is sent to a
+                server, because there is no server: the page is only HTML, CSS and
+                JavaScript.
+            </p>
+        </section>
+
+        <!-- Tool 1: password generator -->
+        <section class="panel" id="generator">
+            <h2 class="panel-title">1. Password Generator</h2>
+            <p class="panel-text">
+                Choose how long the password should be and which characters it may use,
+                then press Generate.
+            </p>
+
+            <form id="generatorForm">
+                <fieldset class="field-group">
+                    <legend class="legend">Length: <span id="lengthValue">16</span> characters</legend>
+                    <input type="range" id="length" name="length" min="8" max="32" step="1" value="16" class="slider">
+                </fieldset>
+
+                <fieldset class="field-group">
+                    <legend class="legend">Allowed characters</legend>
+                    <input type="checkbox" id="useUpper" name="useUpper" value="upper" checked>
+                    <label for="useUpper">Capital letters (A-Z)</label><br>
+                    <input type="checkbox" id="useNumbers" name="useNumbers" value="numbers" checked>
+                    <label for="useNumbers">Numbers (0-9)</label><br>
+                    <input type="checkbox" id="useSymbols" name="useSymbols" value="symbols" checked>
+                    <label for="useSymbols">Symbols (! @ # $ %)</label>
+                </fieldset>
+
+                <button type="submit" class="btn">Generate password</button>
+            </form>
+
+            <p class="output" id="generatedPassword">Your password will appear here.</p>
+            <p class="hint" id="generatorHint"></p>
+        </section>
+
+        <!-- Tool 2: strength checker -->
+        <section class="panel" id="checker">
+            <h2 class="panel-title">2. Strength Checker</h2>
+            <p class="panel-text">
+                Type a password and the page scores it out of 5 while you type.
+            </p>
+
+            <label for="passwordCheck" class="label">Password to test</label><br>
+            <input type="password" id="passwordCheck" name="passwordCheck" placeholder="Type something long" class="input"><br>
+
+            <div class="meter">
+                <div class="meter-bar" id="meterBar"></div>
+            </div>
+
+            <p class="score" id="scoreText">Score: 0 / 5</p>
+            <p class="hint" id="scoreHint">Start typing to see the score.</p>
+        </section>
+
+        <!-- Tool 3: caesar cipher -->
+        <section class="panel" id="cipher">
+            <h2 class="panel-title">3. Caesar Cipher</h2>
+            <p class="panel-text">
+                A Caesar cipher moves every letter a fixed number of steps in the
+                alphabet. Pick a shift, then encode or decode.
+            </p>
+
+            <label for="cipherText" class="label">Your message</label><br>
+            <textarea id="cipherText" name="cipherText" rows="4" cols="50" placeholder="Type a message here" class="input"></textarea><br>
+
+            <label for="shift" class="label">Shift (1 - 25)</label><br>
+            <input type="number" id="shift" name="shift" min="1" max="25" value="3" class="input input-small"><br>
+
+            <button type="button" class="btn" id="encodeBtn">Encode</button>
+            <button type="button" class="btn btn-ghost" id="decodeBtn">Decode</button>
+
+            <p class="output" id="cipherResult">The result will appear here.</p>
+        </section>
+
+        <!-- Tool 4: contact form -->
+        <section class="panel" id="contact">
+            <h2 class="panel-title">4. Contact form</h2>
+            <p class="panel-text">
+                A form with a check before sending: the name, the email and the message
+                must be filled, and the email must look like an email.
+            </p>
+
+            <form id="contactForm">
+                <label for="visitorName" class="label">Your name</label><br>
+                <input type="text" id="visitorName" name="visitorName" placeholder="Full name" class="input"><br>
+
+                <label for="visitorEmail" class="label">Your email</label><br>
+                <input type="email" id="visitorEmail" name="visitorEmail" placeholder="name@example.com" class="input"><br>
+
+                <label for="visitorMessage" class="label">Message</label><br>
+                <textarea id="visitorMessage" name="visitorMessage" rows="4" cols="50" placeholder="What do you think of the toolkit?" class="input"></textarea><br>
+
+                <button type="submit" class="btn">Send</button>
+                <button type="reset" class="btn btn-ghost">Clear</button>
+            </form>
+
+            <p class="output" id="contactResult">Your message will be checked here.</p>
+        </section>
+
+        <hr class="line">
+
+        <footer class="site-footer">
+            <p class="footer-text">
+                Yousef Mohamed Elsayed &middot; Shahd Elshahat Gamal
+            </p>
+            <p class="footer-text">
+                <a class="footer-link" href="index.html">Back to the home page</a>
+            </p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
