@@ -7,13 +7,14 @@ Science and Engineering.
 
 ## What it is
 
-Cyber Toolkit is a small website with three working tools:
+Cyber Toolkit is a small website with four working blocks:
 
 | Tool | What it does |
 | --- | --- |
 | Password Generator | Builds a random password from a length and character sets you choose |
 | Strength Checker | Scores a password out of 5 and says what is missing |
 | Caesar Cipher | Encodes and decodes text with a letter shift |
+| Contact form | Checks a name, an email and a message before "sending" |
 
 Everything runs in the browser. There is no server and nothing you type is sent anywhere.
 
@@ -21,7 +22,7 @@ Everything runs in the browser. There is no server and nothing you type is sent 
 
 ```
 index.html    the home page: header, hero, cards, table, lists
-tools.html    the tools page: the three working tools
+tools.html    the tools page: the four working blocks
 style.css     every color, border, space and font on the site
 script.js     the functions behind the buttons
 logo.png      the site logo
@@ -31,7 +32,7 @@ logo.png      the site logo
 
 HTML: document structure, headings, paragraphs, lists (`ul`, `ol`, `dl`), table,
 links, image, `mark`, `strong`, `address`, and a form with `label`, `fieldset`,
-`legend`, `input` (text, password, number, range, checkbox), `textarea`,
+`legend`, `input` (text, email, password, number, range, checkbox), `textarea`,
 `select` and buttons.
 
 CSS: the three ways to add CSS (external file here), selectors (element, class, id,
