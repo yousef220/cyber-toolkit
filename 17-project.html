@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber Toolkit | Project</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* This page only: the three deliverable cards and the QR card. */
+        .cards {
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            display: flex;
+            flex-direction: column;
+            flex: 1 1 28%;
+            margin: 0 2% 18px 0;
+        }
+
+        .card-link {
+            margin-top: auto;
+            display: block;
+            color: #22e0ff;
+            font-size: 12px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            text-decoration: none;
+            padding-top: 12px;
+        }
+
+        .qr-panel {
+            background-color: #0d1526;
+            border: 1px solid #1d3a55;
+            border-left: 3px solid #9dff5a;
+            border-radius: 14px;
+            padding: 22px 20px;
+            margin: 22px 0;
+        }
+
+        .qr-card {
+            display: inline-block;
+            background-color: #ffffff;
+            border-radius: 12px;
+            padding: 16px;
+            vertical-align: middle;
+        }
+
+        .qr-card img {
+            display: block;
+            width: 190px;
+            height: 190px;
+        }
+
+        .qr-text {
+            display: inline-block;
+            width: 60%;
+            vertical-align: middle;
+            margin-left: 22px;
+        }
+
+        @media (max-width: 720px) {
+            .card {
+                flex: 1 1 100%;
+                margin-right: 0;
+            }
+
+            .qr-text {
+                width: 100%;
+                margin: 16px 0 0 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="wrap">
+
+        <header class="site-header">
+            <a class="brand" href="index.html">
+                <img src="logo.png" alt="Cyber Toolkit logo" width="46" height="46">
+                <span class="brand-name">Cyber Toolkit</span>
+            </a>
+
+            <nav class="menu">
+                <a class="menu-link" href="index.html">Home</a>
+                <a class="menu-link" href="tools.html">Tools</a>
+                <a class="menu-link menu-link-active" href="project.html">Project</a>
+                <a class="menu-link" href="index.html#about">About</a>
+            </nav>
+        </header>
+
+        <section class="hero">
+            <p class="tag">Project page</p>
+            <h1 class="hero-title">The site, the presentation and the report</h1>
+            <p class="hero-text">
+                One page that gathers everything about Cyber Toolkit: the working site,
+                the slides that walk through it, and the written report. Scan the code
+                below and you land here, on a phone or on a laptop.
+            </p>
+            <a class="btn" href="https://yousef220.github.io/cyber-toolkit/">Open the live site</a>
+            <a class="btn btn-ghost" href="Cyber-Toolkit-Presentation.pdf">Open the slides</a>
+        </section>
+
+        <section class="section">
+            <h2 class="section-title">Three things to look at</h2>
+
+            <div class="cards">
+                <div class="card">
+                    <h3 class="card-title">The live site</h3>
+                    <p class="card-text">
+                        Two pages and four working tools: a password generator, a strength
+                        checker, a Caesar cipher and a contact form. Everything runs in the
+                        browser.
+                    </p>
+                    <p class="card-tag">index.html &middot; tools.html</p>
+                    <a class="card-link" href="https://yousef220.github.io/cyber-toolkit/">Open the site &rarr;</a>
+                </div>
+
+                <div class="card">
+                    <h3 class="card-title">The presentation</h3>
+                    <p class="card-text">
+                        Twelve slides: the idea, what the site does, how it is built, and
+                        what makes each button answer.
+                    </p>
+                    <p class="card-tag">PDF &middot; 12 slides</p>
+                    <a class="card-link" href="Cyber-Toolkit-Presentation.pdf">Open the slides &rarr;</a>
+                </div>
+
+                <div class="card">
+                    <h3 class="card-title">The report</h3>
+                    <p class="card-text">
+                        The written side: the goal, the pages and files, how each tool
+                        works, the code layout and the tests that were run.
+                    </p>
+                    <p class="card-tag">PDF &middot; report</p>
+                    <a class="card-link" href="Cyber-Toolkit-Report.pdf">Open the report &rarr;</a>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2 class="section-title">The QR code</h2>
+
+            <div class="qr-panel">
+                <div class="qr-card">
+                    <img src="project-qr.png" alt="QR code that opens this project page" width="190" height="190">
+                </div>
+                <div class="qr-text">
+                    <h3 class="panel-title">One code, one address</h3>
+                    <p class="panel-text">
+                        The code opens this page, and this page opens everything else.
+                        Print it, put it on a slide, or show it on a screen.
+                    </p>
+                    <p class="hint">
+                        yousef220.github.io/cyber-toolkit/project.html
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <hr class="line">
+
+        <footer class="site-footer">
+            <p class="footer-text">
+                Yousef Mohamed Elsayed &middot; Shahd Elshahat Gamal
+            </p>
+            <p class="footer-text">
+                <a class="footer-link" href="index.html">Back to the home page</a>
+            </p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
