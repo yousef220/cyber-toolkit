@@ -1,6 +1,5 @@
 /* =============================================================
    Cyber Toolkit - style.css
-   CSE211 Web Programming project
    1. Global      2. Header     3. Hero       4. Cards
    5. Table       6. Lists      7. Panels     8. Tools
    9. Footer     10. Small screens
@@ -376,7 +375,7 @@ mark {
 
 /* ---------- 10. Small screens ---------- */
 
-/* The lectures did not cover media queries, so this one rule is an extra:
+/* One extra rule for small screens:
    it stacks the cards and the header on a phone screen. */
 
 @media (max-width: 720px) {
