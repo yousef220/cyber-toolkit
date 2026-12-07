@@ -1,10 +1,8 @@
 # Cyber Toolkit
 
-A two-page website with four small security tools that run entirely in the browser,
-plus a project page that gathers the slides and the report.
+A two-page website with four small security tools that run entirely in the browser.
 
 **Live site:** https://yousef220.github.io/cyber-toolkit/
-**Project page:** https://yousef220.github.io/cyber-toolkit/project.html
 
 ## What it is
 
@@ -24,13 +22,9 @@ Everything runs in the browser. There is no server and nothing you type is sent 
 ```
 index.html    the home page: header, hero, cards, table, lists
 tools.html    the tools page: the four working blocks
-project.html  the project page: the site, the slides, the report, the QR code
 style.css     every color, border, space and font on the site
 script.js     the functions behind the buttons
 logo.png      the site logo
-project-qr.png  QR code that opens project.html
-Cyber-Toolkit-Presentation.pptx / .pdf   the slides
-Cyber-Toolkit-Report.pdf                 the written report
 ```
 
 ## What it is built with
@@ -49,15 +43,11 @@ text properties (align, transform, letter-spacing, line-height, white-space).
 JavaScript: functions, `if` statements, loops, `getElementById`, `addEventListener`
 and changing the page with `textContent` and `style`.
 
-## Presentation and report
+## Presentation
 
-- `Cyber-Toolkit-Presentation.pptx` - the editable slides
-- `Cyber-Toolkit-Presentation.pdf` - the same slides as a PDF
-- `Cyber-Toolkit-Report.pdf` - the written report
+A short presentation about the site is in this repository: `Cyber-Toolkit-Presentation.pptx`.
 
-The project page gathers all three: https://yousef220.github.io/cyber-toolkit/project.html
-
-![QR code for the project page](project-qr.png)
+![QR code for the live site](qr.png)
 
 ## Run it
 
